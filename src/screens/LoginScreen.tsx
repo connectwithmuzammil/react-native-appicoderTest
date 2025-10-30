@@ -32,7 +32,6 @@ type LoginFormData = {
 const LoginScreen: React.FC = () => {
   const dispatch = useDispatch<AppDispatch>();
 
-  // ✅ Step 2: Setup useForm
   const {
     control,
     handleSubmit,

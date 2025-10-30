@@ -1,6 +1,4 @@
-/**
- * App.tsx — root of the app
- */
+
 import React from 'react';
 import { StatusBar, useColorScheme,View,Text, StyleSheet } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
